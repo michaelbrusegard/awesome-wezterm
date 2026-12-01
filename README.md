@@ -112,3 +112,4 @@ To enhance your WezTerm configuration experience:
 - [usrivastava92/widgets.wez](https://github.com/usrivastava92/widgets.wez) - Cross-platform status bar widgets for CPU, RAM, battery, network, and disk on macOS, Linux, and Windows.
 - [sravioli/beacon.wz](https://github.com/sravioli/beacon.wz) - Non-blocking update notifications for Git-tracked configurations.
 - [sravioli/stargaze.wz](https://github.com/sravioli/stargaze.wz) - Stars the GitHub repositories of your installed plugins.
+- [sravioli/warden.wz](https://github.com/sravioli/warden.wz) - Schema validation and normalization for configuration tables.
