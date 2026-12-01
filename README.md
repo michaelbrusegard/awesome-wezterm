@@ -57,6 +57,7 @@ To enhance your WezTerm configuration experience:
 ## Panes
 
 - [ChrisGVE/pivot_panes.wezterm](https://github.com/ChrisGVE/pivot_panes.wezterm) - Toggle pane orientation between horizontal and vertical splits.
+- [agergec/panes-in-sync.wezterm](https://github.com/agergec/panes-in-sync.wezterm) - Synchronized input to all panes of a tab, a pane mover, tmux-style layouts and gathering or disbanding tabs.
 - [bad-noodles/stack.wez](https://github.com/bad-noodles/stack.wez) - Stacked pane mode, work with multiple panes but see only one at a time.
 
 ## Session
@@ -110,4 +111,5 @@ To enhance your WezTerm configuration experience:
 - [btrachey/wezterm-replay](https://github.com/btrachey/wezterm-replay) - Parse command output and get URLs, shell commands, etc. pasted into your next prompt.
 - [usrivastava92/widgets.wez](https://github.com/usrivastava92/widgets.wez) - Cross-platform status bar widgets for CPU, RAM, battery, network, and disk on macOS, Linux, and Windows.
 - [sravioli/beacon.wz](https://github.com/sravioli/beacon.wz) - Non-blocking update notifications for Git-tracked configurations.
+- [sravioli/stargaze.wz](https://github.com/sravioli/stargaze.wz) - Stars the GitHub repositories of your installed plugins.
 - [sravioli/warden.wz](https://github.com/sravioli/warden.wz) - Schema validation and normalization for configuration tables.
