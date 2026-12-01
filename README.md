@@ -71,6 +71,7 @@ To enhance your WezTerm configuration experience:
 - [abidibo/wezterm-sessions](https://github.com/abidibo/wezterm-sessions) - Save and restore sessions.
 - [srackham/tabsets.wezterm](https://github.com/srackham/tabsets.wezterm) - Load, save, rename and delete named sets of tabs.
 - [ryanmsnyder/workspace-manager.wezterm](https://github.com/ryanmsnyder/workspace-manager.wezterm) - Navigate projects effortlessly with smart workspace switching and keyboard-driven navigation.
+- [sravioli/harbor.wz](https://github.com/sravioli/harbor.wz) - Workspace picker with session save and restore for tabs, windows, splits, and scrollback.
 
 ## Tab bar
 
@@ -80,6 +81,7 @@ To enhance your WezTerm configuration experience:
 - [yriveiro/wezterm-status](https://github.com/yriveiro/wezterm-status) - Configurable status for the retro tab bar.
 - [yriveiro/wezterm-tabs](https://github.com/yriveiro/wezterm-tabs) - Configurable tabs for the retro tab bar.
 - [pro-vi/wezterm-attention](https://github.com/pro-vi/wezterm-attention) - Turns your tab bar into a notification system with colored tab indicators.
+- [sravioli/mosaic.wz](https://github.com/sravioli/mosaic.wz) - Status bar engine that fits modules into the free tab bar columns, with eight presets.
 
 ## Themes
 
@@ -107,4 +109,5 @@ To enhance your WezTerm configuration experience:
 - [sravioli/warp.wz](https://github.com/sravioli/warp.wz) - General-purpose utility library with string, table, list, path, and filesystem helpers.
 - [btrachey/wezterm-replay](https://github.com/btrachey/wezterm-replay) - Parse command output and get URLs, shell commands, etc. pasted into your next prompt.
 - [usrivastava92/widgets.wez](https://github.com/usrivastava92/widgets.wez) - Cross-platform status bar widgets for CPU, RAM, battery, network, and disk on macOS, Linux, and Windows.
+- [sravioli/beacon.wz](https://github.com/sravioli/beacon.wz) - Non-blocking update notifications for Git-tracked configurations.
 - [sravioli/warden.wz](https://github.com/sravioli/warden.wz) - Schema validation and normalization for configuration tables.
