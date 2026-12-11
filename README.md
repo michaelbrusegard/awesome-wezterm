@@ -62,6 +62,7 @@ To enhance your WezTerm configuration experience:
 
 ## Session
 
+- [cweimann/ssh-menu.wezterm](https://github.com/cweimann/ssh-menu.wezterm) - PuTTY-style Alt+Space menu: fuzzy-pick SSH hosts from your ssh config and duplicate the current session (including ProxyJump) in a new window or tab.
 - [DavidRR-F/quick_domains.wezterm](https://github.com/DavidRR-F/quick_domains.wezterm) - Faster way to search and attach to (SSH) domains.
 - [isseii10/workspace-picker.wezterm](https://github.com/isseii10/workspace-picker.wezterm) - Workspace switcher with `zoxide` integration.
 - [JuanraCM/wsinit.wezterm](https://github.com/JuanraCM/wsinit.wezterm) - A simple and flexible way to manage and initialize workspace configurations.
