@@ -113,3 +113,4 @@ To enhance your WezTerm configuration experience:
 - [sravioli/beacon.wz](https://github.com/sravioli/beacon.wz) - Non-blocking update notifications for Git-tracked configurations.
 - [sravioli/stargaze.wz](https://github.com/sravioli/stargaze.wz) - Stars the GitHub repositories of your installed plugins.
 - [sravioli/warden.wz](https://github.com/sravioli/warden.wz) - Schema validation and normalization for configuration tables.
+- [Cole-Godfrey/whatis.nvim](https://github.com/Cole-Godfrey/whatis.nvim) - Lists what the exit codes, Unix times, error codes and cron schedules on the screen mean, or explains the one you click.
